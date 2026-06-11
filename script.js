@@ -1,32 +1,43 @@
-// Search input select karo
-const searchInput = document.querySelector("input");
+// Selection of element in DOM
 
-// Enter press hone par search message dikhaye
-searchInput.addEventListener("keypress", function(event) {
-    if (event.key === "Enter") {
-        const searchText = searchInput.value.trim();
+// var a=document.querySelector("h1")
+// console.log(a)
 
-        if (searchText === "") {
-            alert("Please enter a restaurant name!");
-        } else {
-            alert(`Searching for: ${searchText}`);
-        }
-    }
-});
 
-// Welcome message
-window.addEventListener("load", function() {
-    console.log("Welcome to Foodie!");
-    
-});
-const btn = document.getElementById("searchBtn");
+// ( Changin HTML )  its the way to change the content of html element
 
-btn.addEventListener("click", () => {
-    const value = document.getElementById("searchBox").value;
+// var a=document.querySelector("h1")
+// a.innerHTML="HYY Aman Kais ho"
+// console.log(a)
 
-    if (value === "") {
-        alert("Please enter something!");
+// ( Changing CSS ) its the way to change the css of html element
+// var a=document.querySelector("h1")
+// a.style.color="red"
+// a.style.backgroundColor="black"
+
+// (Eventlistner is the way to add event in html element )
+
+// var a = document.querySelector("h1")
+
+// a.addEventListener("click" , function(){
+//     a. style.color="yellow"
+//     a.innerHTML="this the way to add event in html element"
+// })
+
+
+var bulb= document.querySelector("#bulb")
+var btn= document.querySelector("button")
+
+var flag =0
+
+btn.addEventListener("click" , function(){
+    if(flag === 0){
+        bulb.style.backgroundColor="yellow"
+        console.log("clickeddddd")
+        flag = 1
     } else {
-        alert("Searching for: " + value);
+        bulb.style.backgroundColor="black"
+        console.log("unclickeddddd")
+        flag = 0
     }
-});
+})

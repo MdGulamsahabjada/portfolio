@@ -1,139 +1,203 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>thia is new PAGE</title>
-    <link rel="shortcut icon" href="https://kbcollegebermo.ac.in/images/logo.png" type="image/x-icon">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Md Gulam Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
 </head>
-<style>
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
+<body>
 
-body{
-    background: #f8f8f8;
-}
+<header>
+    <div class="logo">MD GULAM SAHABJADA</div>
 
-/* Header */
-header{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 50px;
-    background-color: #e23744;
-}
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="#education">Education</a>
+        <a href="#certificates">Certificates</a>
+    </nav>
 
-.logo img{
-    
-    width: 120px;
-    border-radius: 10px;
-    transform: translateY(-10px);
-}
+    <button class="dark-btn" onclick="toggleMode()">Mode</button>
+</header>
 
+<section class="hero" id="home">
 
-header ul{
-    display: flex;
-    list-style: none;
-    gap: 25px;
-}
+    <img src="./data/AMAN.jpeg" alt="Profile">
 
-header ul li a{
-    text-decoration: none;
-    color: white;
-    font-size: 18px;
-    font-weight: bold;
-}
+    <h1>
+    Hello, I'm
+    <span id="typing"></span>
+</h1>
+    <p>
+        BCA Student & Web Developer passionate about creating
+        responsive and modern websites using HTML, CSS,
+        JavaScript and React.
+    </p>
 
-header ul li a:hover{
-    color: yellow;
-}
+    <a href="data/RESUME.jpeg" class="btn">Download Resume</a>
 
-/* Main Section */
-main {
-    
-    
-    text-align: center;
-    background: url('bg3.jpg') no-repeat center center;
-    background-size: cover;
-    height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start; /* Top ki taraf */
-    align-items: center;
-    padding-top: 80px; /* Kitna upar chahiye */
-}
+</section>
 
-main img{
-    width: 300px;
-    border-radius: 15px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-}
+<section id="about">
+    <h2 class="section-title">About Me</h2>
 
-main p{
-    margin: 20px 0;
-    font-size: 28px;
-    font-weight: bold;
-    color: rgb(92, 91, 90);
-}
+    <div class="about">
+        <p>
+            I am a BCA student interested in Web Development,
+            Frontend Design and Full Stack Development.
+            I enjoy building creative and responsive websites.
+        </p>
+    </div>
+</section>
 
-main input{
-    width: 60%;
-    max-width: 500px;
-    padding: 15px;
-    border: 2px solid #e23744;
-    border-radius: 30px;
-    font-size: 16px;
-    outline: none;
-}
+<section id="skills">
+<h2 class="section-title">Skills</h2>
 
-main input:focus{
-    box-shadow: 0 0 10px rgba(226,55,68,0.5);
-}
-/* Footer */
-footer{
-    background-color: #e23744;
-    color: white;
-    text-align: center;
-    padding: 20px;
-    font-size: 16px;
-    font-weight: bold;
-    margin-top: 50px;
-    box-shadow: 0 -2px 10px rgba(0,0,0,0.2);
-}
+<div class="skill">
+    <h3>HTML</h3>
+    <div class="bar">
+        <div class="html">95%</div>
+    </div>
+</div>
 
-footer:hover{
-    background-color: #c92a37;
-    transition: 0.3s ease;
-}
-</style>
-     <body>
-        <header>
-            <div  class="logo">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReXWIK_1cLGIE4_-8eVqLr4PG2hvh0TvbuUg&s" alt="">
+<div class="skill">
+    <h3>CSS</h3>
+    <div class="bar">
+        <div class="css">90%</div>
+    </div>
+</div>
 
+<div class="skill">
+    <h3>JavaScript</h3>
+    <div class="bar">
+        <div class="js">85%</div>
+    </div>
+</div>
+
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects">
+
+        <div class="project">
+            <img src="https://i.ytimg.com/vi/zQ5eijfpuu8/sddefault.jpg" alt="">
+            <div class="project-content">
+                <h3>Expense Tracker</h3>
+                <p>Track income and expenses easily.</p>
             </div>
-            <ul>
-                <li><a href=""> Invester Relations </a></li>
-                <li><a href=""> Add restraurent</a></li>
-                <li><a href=""> login</a></Li>
-                 <li><a href=""> signup</a></li>   
-            </ul>
-        </header>
-        <main>
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReXWIK_1cLGIE4_-8eVqLr4PG2hvh0TvbuUg&s" alt="">
-            <p> Discover the bst food & Drink </p>
-            <input type="text" placeholder="Search for restaurants...">
-        </main>
-        <footer>
-            Copyright &copy; | © 2024 Foodie. All rights reserved.
-        </footer>
-        <input type="text" id="searchBox" placeholder="Search for restaurants...">
-<button id="searchBtn">Search</button>
-        <script src="js/script.js"></script>
-     </body>
+        </div>
 
+        <div class="project">
+            <img src="https://user-images.githubusercontent.com/48729682/222124168-70e510a9-0232-4c71-9939-cd7e8c512fcc.png" alt="">
+            <div class="project-content">
+                <h3>Spotify Clone</h3>
+                <p>Music player website UI clone.</p>
+            </div>
+        </div>
+
+        <div class="project">
+            <img src="https://www.sarvika.com/wp-content/uploads/2022/02/Student-Management-System.png" alt="">
+            <div class="project-content">
+                <h3>Student Management</h3>
+                <p>Manage students and records.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="5" placeholder="Message"></textarea>
+        <button>Send Message</button>
+    </div>
+</section>
+<div class="skill-box">
+    <h3>HTML</h3>
+    <div class="bar">
+        <div class="progress html">95%</div>
+    </div>
+</div>
+<section id="education">
+    <h2 class="section-title">Education</h2>
+
+    <div class="timeline">
+        <div class="edu-card">
+            <h3>BCA</h3>
+            <p>K.B COLLAGE BERMO (BBMKU)</p>
+            <span>2023 - 2026</span>
+        </div>
+
+        <div class="edu-card">
+            <h3>12th</h3>
+            <p>RAMBILASH +2 HIGH SCHOOL BERMO</p>
+            <span>2023</span>
+        </div>
+
+        <div class="edu-card">
+            <h3>10th</h3>
+            <p>U.H.S NEW SELECTED DHORI BERMO</p>
+            <span>2020</span>
+        </div>
+    </div>
+</section>
+</div>
+</section>
+<div class="social" >
+<a href="https://github.com/MdGulamsahabjada"><i class="fab fa-github"></i></a>
+<a href="https://www.linkedin.com/in/md-gulam-sahabjada-70b903327/"><i class="fab fa-linkedin"></i></a>
+<a href="https://www.facebook.com/share/1BJZWd9stj/"><i class="fab fa-instagram"></i></a>
+<a href="https://www.facebook.com/share/1BJZWd9stj/"><i class="fab fa-facebook"></i></a>
+</div>
+<section id="certificates">
+    <h2 class="section-title">Certificates</h2>
+
+    <div class="projects">
+
+        <div class="project">
+            <img src="data/java234.png" alt="">
+            <div class="project-content">
+                <h3>Java Programming</h3>
+            </div>
+        </div>
+
+        <div class="project">
+            <img src="data/wev234.png" alt="">
+            <div class="project-content">
+                <h3>Web Development</h3>
+            </div>
+        </div>
+
+    </div>
+</section>
+<div data-aos="fade-up">
+    Content Here
+</div>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init();
+</script>
+<footer>
+    <p>© 2026 Aman Raj | All Rights Reserved</p>
+    <button id="topBtn">↑</button>
+</footer>
+<script src="script.js"></script>
+</body>
 </html>
