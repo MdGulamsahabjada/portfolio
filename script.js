@@ -24,20 +24,25 @@
 //     a.innerHTML="this the way to add event in html element"
 // })
 
+function toggleMode(){
+    document.body.classList.toggle("light-mode");
+}
 
-var bulb= document.querySelector("#bulb")
-var btn= document.querySelector("button")
+const text = "Md Gulam";
+let i = 0;
 
-var flag =0
-
-btn.addEventListener("click" , function(){
-    if(flag === 0){
-        bulb.style.backgroundColor="yellow"
-        console.log("clickeddddd")
-        flag = 1
-    } else {
-        bulb.style.backgroundColor="black"
-        console.log("unclickeddddd")
-        flag = 0
+function typingEffect(){
+    if(i < text.length){
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typingEffect,150);
     }
-})
+}
+document.getElementById("topBtn").onclick = () =>{
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+}
+
+typingEffect();
